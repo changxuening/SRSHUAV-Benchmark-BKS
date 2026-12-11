@@ -1,0 +1,289 @@
+{
+  "instances": [
+    {
+      "id": "D-SF-01_H1000_T",
+      "base_id": "D-SF-01",
+      "partition": "train",
+      "stratum": "SF",
+      "horizon": 1000,
+      "endurance": "T",
+      "generation_seed": 261130101,
+      "sha256": "0ee73c2c859161da7a1acc3856f9116d1487d9c2588763b79ed491ed52b2c3e4"
+    },
+    {
+      "id": "D-SF-02_H1500_R",
+      "base_id": "D-SF-02",
+      "partition": "train",
+      "stratum": "SF",
+      "horizon": 1500,
+      "endurance": "R",
+      "generation_seed": 261130102,
+      "sha256": "0d92bb30779c150ae40bd18af1e96be798555dfbf1fdedeb3e16c14852b3bf9d"
+    },
+    {
+      "id": "D-SF-03_H2000_T",
+      "base_id": "D-SF-03",
+      "partition": "train",
+      "stratum": "SF",
+      "horizon": 2000,
+      "endurance": "T",
+      "generation_seed": 261130103,
+      "sha256": "9a1fe951f8fefd053211dab29e51f636e50da19278116221dad74e086ef4438c"
+    },
+    {
+      "id": "D-KS-01_H1000_R",
+      "base_id": "D-KS-01",
+      "partition": "train",
+      "stratum": "KS",
+      "horizon": 1000,
+      "endurance": "R",
+      "generation_seed": 261130201,
+      "sha256": "304931fa0fecdda49f6f29904b7ea5aecab00919233e33a9a712a3b9f233fb9a"
+    },
+    {
+      "id": "D-KS-02_H1500_T",
+      "base_id": "D-KS-02",
+      "partition": "train",
+      "stratum": "KS",
+      "horizon": 1500,
+      "endurance": "T",
+      "generation_seed": 261130202,
+      "sha256": "87ee4877dcb5fc20738ef62fe1b7ed5e85c7b36b1cc5aff82f7dcf51ab60ef85"
+    },
+    {
+      "id": "D-KS-03_H2000_R",
+      "base_id": "D-KS-03",
+      "partition": "train",
+      "stratum": "KS",
+      "horizon": 2000,
+      "endurance": "R",
+      "generation_seed": 261130203,
+      "sha256": "4d189aba2cdeaada39a3f2b421ba0eade984b1d76550ff0cfc53c738cb6425c2"
+    },
+    {
+      "id": "D-MF-01_H1000_T",
+      "base_id": "D-MF-01",
+      "partition": "train",
+      "stratum": "MF",
+      "horizon": 1000,
+      "endurance": "T",
+      "generation_seed": 261130301,
+      "sha256": "7dcbdfca4fbf354d91b9b9005a000f817e25d974ff820563f9b6aecab73abb5a"
+    },
+    {
+      "id": "D-MF-02_H1500_R",
+      "base_id": "D-MF-02",
+      "partition": "train",
+      "stratum": "MF",
+      "horizon": 1500,
+      "endurance": "R",
+      "generation_seed": 261130302,
+      "sha256": "7f49b71571d877c7179917b3293ce8748e0fa7f9eb9b548e3326998d1cccd605"
+    },
+    {
+      "id": "D-MF-03_H2000_T",
+      "base_id": "D-MF-03",
+      "partition": "train",
+      "stratum": "MF",
+      "horizon": 2000,
+      "endurance": "T",
+      "generation_seed": 261130303,
+      "sha256": "9370d201cf3830f57797fcacd7ad8891436d02af73bcea1a0f63f4b9af272ec7"
+    },
+    {
+      "id": "D-KG-01_H1000_R",
+      "base_id": "D-KG-01",
+      "partition": "train",
+      "stratum": "KG",
+      "horizon": 1000,
+      "endurance": "R",
+      "generation_seed": 261130401,
+      "sha256": "d37ae839c3c2ef6e805ced065e606b9610eac22b8ec0e1cf34cda3d41ac3ed83"
+    },
+    {
+      "id": "D-KG-02_H1500_T",
+      "base_id": "D-KG-02",
+      "partition": "train",
+      "stratum": "KG",
+      "horizon": 1500,
+      "endurance": "T",
+      "generation_seed": 261130402,
+      "sha256": "f9165e6e7ba640bdfd90277baf7bc791a78fae6275751327e8d2bee20f1ccc38"
+    },
+    {
+      "id": "D-KG-03_H2000_R",
+      "base_id": "D-KG-03",
+      "partition": "train",
+      "stratum": "KG",
+      "horizon": 2000,
+      "endurance": "R",
+      "generation_seed": 261130403,
+      "sha256": "8f1294b6f89adaf2da772dfd228388d19c3e0de633ef1a09f654eeecbaa02f8c"
+    },
+    {
+      "id": "C-SF-01_H1000_R",
+      "base_id": "C-SF-01",
+      "partition": "confirm",
+      "stratum": "SF",
+      "horizon": 1000,
+      "endurance": "R",
+      "generation_seed": 261131101,
+      "sha256": "8caa6ec8f95c06cc9536e518f3b186eb8b7397b017acee44a1aadd443843cbcf"
+    },
+    {
+      "id": "C-SF-02_H1500_T",
+      "base_id": "C-SF-02",
+      "partition": "confirm",
+      "stratum": "SF",
+      "horizon": 1500,
+      "endurance": "T",
+      "generation_seed": 261131102,
+      "sha256": "c55e8f46bb21c9aa1337f3f5d4eb3ff69203f6e76f9a1190c0bea4bc98dbb8d9"
+    },
+    {
+      "id": "C-SF-03_H2000_R",
+      "base_id": "C-SF-03",
+      "partition": "confirm",
+      "stratum": "SF",
+      "horizon": 2000,
+      "endurance": "R",
+      "generation_seed": 261131103,
+      "sha256": "7bb56d398c036d97a5eb8b10e41a951da98f1cfe8978fcfcb20c0af1769a81d2"
+    },
+    {
+      "id": "C-SF-04_H2000_T",
+      "base_id": "C-SF-04",
+      "partition": "confirm",
+      "stratum": "SF",
+      "horizon": 2000,
+      "endurance": "T",
+      "generation_seed": 261131104,
+      "sha256": "e4b78b019d8a754504d8e7d5795eeabd688f57739316383bc975d66c6c8c4e30"
+    },
+    {
+      "id": "C-KS-01_H1000_T",
+      "base_id": "C-KS-01",
+      "partition": "confirm",
+      "stratum": "KS",
+      "horizon": 1000,
+      "endurance": "T",
+      "generation_seed": 261131201,
+      "sha256": "84d12ce88e49e2b1de685e9d10bffcf8ae750192301fef34182837762bc2df7d"
+    },
+    {
+      "id": "C-KS-02_H1500_R",
+      "base_id": "C-KS-02",
+      "partition": "confirm",
+      "stratum": "KS",
+      "horizon": 1500,
+      "endurance": "R",
+      "generation_seed": 261131202,
+      "sha256": "78e89e45082541ff401b0cb8d898ab6449ae6a813cb6b9b447991614aba3f261"
+    },
+    {
+      "id": "C-KS-03_H2000_T",
+      "base_id": "C-KS-03",
+      "partition": "confirm",
+      "stratum": "KS",
+      "horizon": 2000,
+      "endurance": "T",
+      "generation_seed": 261131203,
+      "sha256": "fc5a70dd1480c383d6670ce1b0eeef323909a2f238da647862e0126455aec08e"
+    },
+    {
+      "id": "C-KS-04_H2000_R",
+      "base_id": "C-KS-04",
+      "partition": "confirm",
+      "stratum": "KS",
+      "horizon": 2000,
+      "endurance": "R",
+      "generation_seed": 261131204,
+      "sha256": "60112f0cd61198ade317e5b8e514c91f3691ba5a252fadaa14742b3144f66a94"
+    },
+    {
+      "id": "C-MF-01_H1000_R",
+      "base_id": "C-MF-01",
+      "partition": "confirm",
+      "stratum": "MF",
+      "horizon": 1000,
+      "endurance": "R",
+      "generation_seed": 261131301,
+      "sha256": "63a01fa0478460aa8b274053e23ad7343105a60fd07c6397028b1d3fb879a7d4"
+    },
+    {
+      "id": "C-MF-02_H1500_T",
+      "base_id": "C-MF-02",
+      "partition": "confirm",
+      "stratum": "MF",
+      "horizon": 1500,
+      "endurance": "T",
+      "generation_seed": 261131302,
+      "sha256": "f3eb8d6089d9d00c5f50fca1714d2c2b0f1e1f45b7c02b6579c7192fe3f59570"
+    },
+    {
+      "id": "C-MF-03_H2000_R",
+      "base_id": "C-MF-03",
+      "partition": "confirm",
+      "stratum": "MF",
+      "horizon": 2000,
+      "endurance": "R",
+      "generation_seed": 261131303,
+      "sha256": "7e726b4590021c368ed418fe635ea3caf15e904be7aee405217cf7ab2d20a879"
+    },
+    {
+      "id": "C-MF-04_H2000_T",
+      "base_id": "C-MF-04",
+      "partition": "confirm",
+      "stratum": "MF",
+      "horizon": 2000,
+      "endurance": "T",
+      "generation_seed": 261131304,
+      "sha256": "81c679df177fbbf7a96555d0425d8b9bf91ba27400323795dec5659ea553cdc8"
+    },
+    {
+      "id": "C-KG-01_H1000_T",
+      "base_id": "C-KG-01",
+      "partition": "confirm",
+      "stratum": "KG",
+      "horizon": 1000,
+      "endurance": "T",
+      "generation_seed": 261131401,
+      "sha256": "9b862e9f9c25136d8e59874b8098b7235102d24a645700b6f42b086328430840"
+    },
+    {
+      "id": "C-KG-02_H1500_R",
+      "base_id": "C-KG-02",
+      "partition": "confirm",
+      "stratum": "KG",
+      "horizon": 1500,
+      "endurance": "R",
+      "generation_seed": 261131402,
+      "sha256": "c98133f7f961a7b83ac6b148b5491908bc268b9db951bcc0d870ae97010c20ad"
+    },
+    {
+      "id": "C-KG-03_H2000_T",
+      "base_id": "C-KG-03",
+      "partition": "confirm",
+      "stratum": "KG",
+      "horizon": 2000,
+      "endurance": "T",
+      "generation_seed": 261131403,
+      "sha256": "0dd4c9c2b59a679d23614849a7a3f87ba54f8533e95f4409bc88d98756180cc7"
+    },
+    {
+      "id": "C-KG-04_H2000_R",
+      "base_id": "C-KG-04",
+      "partition": "confirm",
+      "stratum": "KG",
+      "horizon": 2000,
+      "endurance": "R",
+      "generation_seed": 261131404,
+      "sha256": "e2b59869712de455ef5aeb9300f55e6d71b854f116566d375cb8b4920a5df6a8"
+    }
+  ],
+  "benchmark_cases": 144,
+  "training": 12,
+  "confirmation": 16,
+  "overlap": 0,
+  "shortlist_lock_sha256": "d18a62b88cf5592d6ed0fe9fd655a2762214871081af6eac5a1695d3c47cef8f"
+}

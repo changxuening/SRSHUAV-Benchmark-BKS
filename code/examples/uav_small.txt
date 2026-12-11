@@ -1,0 +1,7 @@
+# Two locations, two UAVs. Location 1 requires a scan followed by delivery.
+2 2
+0.5 1 50    0.5 1 50
+40 2    1 1 3 10    1 2 4 0
+25 1    2 1 4 2 4 0
+0 2 4
+0 0 1

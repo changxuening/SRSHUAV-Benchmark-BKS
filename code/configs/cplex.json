@@ -1,0 +1,7 @@
+{
+  "mipgap": 0.0,
+  "proof_gap_tolerance": 1e-9,
+  "primary_allowance": 1e-6,
+  "minimum_remaining_seconds": 1e-6,
+  "stage2_time_floor_seconds": 0.001
+}

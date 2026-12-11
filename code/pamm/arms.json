@@ -1,0 +1,339 @@
+{
+  "arms": {
+    "full": {
+      "arm": {
+        "name": "seed_with_chain_repair",
+        "repair": true,
+        "seed_policy": "beam_diverse"
+      }
+    },
+    "a0": {
+      "arm": {
+        "name": "seed_with_chain_repair",
+        "repair": true,
+        "seed_policy": null
+      }
+    },
+    "a1": {
+      "arm": {
+        "name": "seed_with_chain_repair",
+        "repair": true,
+        "seed_policy": "beam_diverse"
+      }
+    },
+    "a2": {
+      "arm": {
+        "name": "seed_with_chain_repair",
+        "repair": true,
+        "seed_policy": "beam_diverse"
+      }
+    },
+    "a3": {
+      "arm": {
+        "name": "seed_with_chain_repair",
+        "repair": false,
+        "seed_policy": "beam_diverse"
+      }
+    },
+    "a4": {
+      "arm": {
+        "name": "seed_with_chain_repair",
+        "repair": true,
+        "seed_policy": "beam_diverse"
+      }
+    }
+  },
+  "parameters": {
+    "full": {
+      "algorithm_name": "PAMM-LP-FullLS",
+      "enable_a_local_search": true,
+      "enable_local_search": true,
+      "enable_p_local_search": true,
+      "enable_relay_consolidation": true,
+      "evaluation_timing_mode": "lp",
+      "exact_crossgen_dedup_enabled": true,
+      "exact_intensify_every": 80,
+      "exact_intensify_quiet": true,
+      "exact_intensify_time_limit_stage1": 1.0,
+      "exact_intensify_time_limit_stage2": 0.05,
+      "exact_max_candidates_per_call": 1,
+      "exact_selection_mode": "elite",
+      "local_search_every": 5,
+      "log_explore_metrics": false,
+      "log_metrics": false,
+      "ls_enable_a": true,
+      "ls_enable_p": true,
+      "ls_enable_relay": true,
+      "ls_ratio": 0.15,
+      "ls_top_k": 0,
+      "max_gens": 200,
+      "p_T": 0.5,
+      "pop_size": 100,
+      "population_size": 100,
+      "quality_early_stop_enabled": false,
+      "rebuild_a_mode": "scored_sampling",
+      "screening_timing_mode": "earliest",
+      "t_bucket_survivor_cap_ratio": 0.4,
+      "t_explore_move_mix": {
+        "local": 0.2,
+        "recombine": 0.7,
+        "ruin_recreate": 0.1
+      },
+      "t_maturation_enabled": false,
+      "t_maturation_mode": "off",
+      "timing_lp_tol": 1e-06,
+      "use_timing_lp_cache": true,
+      "write_t_diversity_artifacts": false
+    },
+    "a0": {
+      "ablation_label": "a0",
+      "ablation_mode": "a0",
+      "algorithm_name": "PAMM-LP-FullLS",
+      "enable_a_local_search": true,
+      "enable_local_search": true,
+      "enable_p_local_search": true,
+      "enable_relay_consolidation": true,
+      "evaluation_timing_mode": "lp",
+      "exact_crossgen_dedup_enabled": true,
+      "exact_intensify_every": 80,
+      "exact_intensify_quiet": true,
+      "exact_intensify_time_limit_stage1": 1.0,
+      "exact_intensify_time_limit_stage2": 0.05,
+      "exact_max_candidates_per_call": 1,
+      "exact_selection_mode": "elite",
+      "init_mode": "random_only",
+      "local_search_every": 5,
+      "log_explore_metrics": false,
+      "log_metrics": false,
+      "ls_enable_a": true,
+      "ls_enable_p": true,
+      "ls_enable_relay": true,
+      "ls_ratio": 0.15,
+      "ls_top_k": 0,
+      "max_gens": 200,
+      "p_T": 0.5,
+      "pop_size": 100,
+      "population_size": 100,
+      "quality_early_stop_enabled": false,
+      "rebuild_a_mode": "scored_sampling",
+      "screening_timing_mode": "earliest",
+      "t_bucket_survivor_cap_ratio": 0.4,
+      "t_explore_move_mix": {
+        "local": 0.2,
+        "recombine": 0.7,
+        "ruin_recreate": 0.1
+      },
+      "t_maturation_enabled": false,
+      "t_maturation_mode": "off",
+      "timing_lp_tol": 1e-06,
+      "use_timing_lp_cache": true,
+      "write_t_diversity_artifacts": false
+    },
+    "a1": {
+      "ablation_label": "a1",
+      "ablation_mode": "a1",
+      "algorithm_name": "PAMM-LP-FullLS",
+      "enable_a_local_search": true,
+      "enable_local_search": true,
+      "enable_p_local_search": true,
+      "enable_relay_consolidation": true,
+      "evaluation_timing_mode": "lp",
+      "exact_crossgen_dedup_enabled": true,
+      "exact_intensify_every": 80,
+      "exact_intensify_quiet": true,
+      "exact_intensify_time_limit_stage1": 1.0,
+      "exact_intensify_time_limit_stage2": 0.05,
+      "exact_max_candidates_per_call": 1,
+      "exact_selection_mode": "elite",
+      "local_search_every": 5,
+      "log_explore_metrics": false,
+      "log_metrics": false,
+      "ls_enable_a": true,
+      "ls_enable_p": true,
+      "ls_enable_relay": true,
+      "ls_ratio": 0.15,
+      "ls_top_k": 0,
+      "max_gens": 200,
+      "p_T": 1.0,
+      "pop_size": 100,
+      "population_size": 100,
+      "quality_early_stop_enabled": false,
+      "rebuild_a_mode": "scored_sampling",
+      "screening_timing_mode": "earliest",
+      "t_bucket_survivor_cap_ratio": 0.4,
+      "t_explore_move_mix": {
+        "local": 0.2,
+        "recombine": 0.7,
+        "ruin_recreate": 0.1
+      },
+      "t_maturation_enabled": false,
+      "t_maturation_mode": "off",
+      "timing_lp_tol": 1e-06,
+      "use_timing_lp_cache": true,
+      "write_t_diversity_artifacts": false
+    },
+    "a2": {
+      "ablation_label": "a2",
+      "ablation_mode": "a2",
+      "algorithm_name": "PAMM-LP-FullLS",
+      "enable_a_local_search": true,
+      "enable_local_search": true,
+      "enable_p_local_search": true,
+      "enable_relay_consolidation": true,
+      "evaluation_timing_mode": "lp",
+      "exact_crossgen_dedup_enabled": true,
+      "exact_intensify_every": 80,
+      "exact_intensify_quiet": true,
+      "exact_intensify_time_limit_stage1": 1.0,
+      "exact_intensify_time_limit_stage2": 0.05,
+      "exact_max_candidates_per_call": 1,
+      "exact_selection_mode": "elite",
+      "local_search_every": 5,
+      "log_explore_metrics": false,
+      "log_metrics": false,
+      "ls_enable_a": true,
+      "ls_enable_p": true,
+      "ls_enable_relay": true,
+      "ls_ratio": 0.15,
+      "ls_top_k": 0,
+      "max_gens": 200,
+      "neutral_filter_enabled": false,
+      "p_T": 0.5,
+      "pop_size": 100,
+      "population_size": 100,
+      "quality_early_stop_enabled": false,
+      "rebuild_a_mode": "scored_sampling",
+      "screening_timing_mode": "earliest",
+      "t_bucket_survivor_cap_ratio": 0.4,
+      "t_explore_move_mix": {
+        "local": 0.2,
+        "recombine": 0.7,
+        "ruin_recreate": 0.1
+      },
+      "t_maturation_enabled": false,
+      "t_maturation_mode": "off",
+      "timing_lp_tol": 1e-06,
+      "use_timing_lp_cache": true,
+      "write_t_diversity_artifacts": false
+    },
+    "a3": {
+      "ablation_label": "a3",
+      "ablation_mode": "a3",
+      "algorithm_name": "PAMM-LP-FullLS",
+      "enable_a_local_search": false,
+      "enable_local_search": false,
+      "enable_p_local_search": false,
+      "enable_relay_consolidation": false,
+      "evaluation_timing_mode": "lp",
+      "exact_crossgen_dedup_enabled": true,
+      "exact_intensify_every": 80,
+      "exact_intensify_quiet": true,
+      "exact_intensify_time_limit_stage1": 1.0,
+      "exact_intensify_time_limit_stage2": 0.05,
+      "exact_max_candidates_per_call": 1,
+      "exact_selection_mode": "elite",
+      "local_search_every": 5,
+      "log_explore_metrics": false,
+      "log_metrics": false,
+      "ls_enable_a": false,
+      "ls_enable_p": false,
+      "ls_enable_relay": false,
+      "ls_ratio": 0.15,
+      "ls_top_k": 0,
+      "max_gens": 200,
+      "p_T": 0.5,
+      "pop_size": 100,
+      "population_size": 100,
+      "quality_early_stop_enabled": false,
+      "rebuild_a_mode": "scored_sampling",
+      "screening_timing_mode": "earliest",
+      "t_bucket_survivor_cap_ratio": 0.4,
+      "t_explore_move_mix": {
+        "local": 0.2,
+        "recombine": 0.7,
+        "ruin_recreate": 0.1
+      },
+      "t_maturation_enabled": false,
+      "t_maturation_mode": "off",
+      "timing_lp_tol": 1e-06,
+      "use_timing_lp_cache": true,
+      "write_t_diversity_artifacts": false
+    },
+    "a4": {
+      "ablation_label": "a4",
+      "ablation_mode": "a4",
+      "algorithm_name": "PAMM-LP-FullLS",
+      "enable_a_local_search": true,
+      "enable_local_search": true,
+      "enable_p_local_search": true,
+      "enable_relay_consolidation": true,
+      "evaluation_timing_mode": "lp",
+      "exact_crossgen_dedup_enabled": true,
+      "exact_intensify_every": 0,
+      "exact_intensify_quiet": true,
+      "exact_intensify_time_limit_stage1": 1.0,
+      "exact_intensify_time_limit_stage2": 0.05,
+      "exact_max_candidates_per_call": 0,
+      "exact_selection_mode": "elite",
+      "local_search_every": 5,
+      "log_explore_metrics": false,
+      "log_metrics": false,
+      "ls_enable_a": true,
+      "ls_enable_p": true,
+      "ls_enable_relay": true,
+      "ls_ratio": 0.15,
+      "ls_top_k": 0,
+      "max_gens": 200,
+      "p_T": 0.5,
+      "pop_size": 100,
+      "population_size": 100,
+      "quality_early_stop_enabled": false,
+      "rebuild_a_mode": "scored_sampling",
+      "restricted_milp_enabled": false,
+      "screening_timing_mode": "earliest",
+      "t_bucket_survivor_cap_ratio": 0.4,
+      "t_explore_move_mix": {
+        "local": 0.2,
+        "recombine": 0.7,
+        "ruin_recreate": 0.1
+      },
+      "t_maturation_enabled": false,
+      "t_maturation_mode": "off",
+      "timing_lp_tol": 1e-06,
+      "use_timing_lp_cache": true,
+      "write_t_diversity_artifacts": false
+    }
+  },
+  "operator_protocol": {
+    "initialization": {
+      "evaluated_per_chain": 3,
+      "evaluation_limit": 96,
+      "seconds": 0.75,
+      "slots": 2,
+      "width": 8
+    },
+    "objective_tolerance": 1e-06,
+    "repair": {
+      "evaluated_per_chain": 3,
+      "evaluation_limit": 12,
+      "min_quiet_generations": 5,
+      "period": 10,
+      "seconds": 0.12,
+      "width": 6
+    },
+    "seed_policies": {
+      "beam_density": [
+        "density",
+        "perturbed_density",
+        "reward",
+        "perturbed_density"
+      ],
+      "beam_diverse": [
+        "scarcity",
+        "density",
+        "reward",
+        "perturbed_density"
+      ]
+    }
+  }
+}

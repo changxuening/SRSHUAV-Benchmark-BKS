@@ -1,0 +1,38 @@
+{
+  "seeds": [
+    1365665816,
+    1726465139,
+    841536425,
+    1457827047,
+    862675815,
+    450499683,
+    1983638086,
+    946520016,
+    450815146,
+    1229969413
+  ],
+  "runtime": {
+    "python": "3.10.20",
+    "numpy": "2.2.6",
+    "scipy": "1.15.2",
+    "cplex": "22.1.0.0"
+  },
+  "stopping": {
+    "F1_tolerance": 1.001e-06,
+    "F2_tolerance": 1.001e-06,
+    "max_gens": 200,
+    "minimum_stall_gen": 160,
+    "small_max": [
+      4,
+      12,
+      5
+    ],
+    "stall_patience": 60
+  },
+  "calibration_exclusions": [
+    "Fattahi_H1000_R_FUAV_mfjs05",
+    "Fattahi_H1000_T_FUAV_mfjs05",
+    "Fattahi_H2000_R_FUAV_mfjs10",
+    "Fattahi_H2000_T_FUAV_mfjs10"
+  ]
+}
